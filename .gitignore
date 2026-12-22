@@ -1,0 +1,13 @@
+# Compiled binaries (distributed via GitHub Releases)
+*.exe
+lan-transfer
+
+# Temporary transfer artifacts
+*.part
+Received/
+
+# IDE / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
